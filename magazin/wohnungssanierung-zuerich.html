@@ -92,6 +92,13 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     .article-body p { font-size:.95rem; line-height:1.85; color:var(--text-sec); margin-bottom:18px; }
     .article-body ul { padding-left:20px; margin-bottom:18px; }
     .article-body ul li { font-size:.95rem; line-height:1.8; color:var(--text-sec); margin-bottom:6px; }
+    .article-cost-table { width:100%; border-collapse:collapse; margin:28px 0; font-size:.9rem; }
+    .article-cost-table th { background:var(--text); color:#fff; padding:12px 14px; text-align:left; font-weight:500; font-size:.78rem; letter-spacing:.05em; border:1px solid var(--text); }
+    .article-cost-table td { padding:12px 14px; border:1px solid var(--border); vertical-align:top; color:var(--text-sec); line-height:1.6; }
+    .article-cost-table td:first-child { font-weight:600; color:var(--text); white-space:nowrap; }
+    .article-cost-table td:last-child { white-space:nowrap; }
+    .article-cost-table tr:nth-child(even) td { background:var(--section-soft); }
+    @media(max-width:600px){ .article-cost-table { display:block; overflow-x:auto; font-size:.85rem; } }
     .sidebar-cta { background:var(--text); color:#fff; padding:32px; border-radius:4px; margin-bottom:32px; }
     .sidebar-cta h4 { font-family:var(--font-h); font-size:1.25rem; font-weight:300; margin-bottom:12px; }
     .sidebar-cta p { font-size:.85rem; opacity:.75; line-height:1.7; margin-bottom:20px; }
