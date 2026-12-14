@@ -1680,3 +1680,15 @@ p  { font-size: 1rem; color: var(--text-sec); line-height: 1.8; }
 @media (max-width: 600px) {
   .sh-grid { grid-template-columns: 1fr !important; }
 }
+
+/* ── Magazin sidebar: CTA box fixes + popular services box ── */
+.sidebar-cta { background: var(--text); color: #fff; }
+.sidebar-cta h4 { color: #fff; }
+.sidebar-cta p { color: #fff; }
+.sidebar-cta .btn { width: 100%; box-sizing: border-box; justify-content: center; text-align: center; white-space: normal; padding: 14px 16px; line-height: 1.3; }
+.sidebar-popular { background: var(--section-soft); padding: 24px; border-radius: 4px; margin-bottom: 32px; }
+.sidebar-popular h5 { font-family: var(--font-h); font-size: .9rem; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; margin-bottom: 12px; color: var(--text-sec); }
+.sidebar-popular__link { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--border); font-size: .9rem; font-weight: 500; color: var(--text); text-decoration: none; transition: color .2s; }
+.sidebar-popular__link:last-child { border-bottom: none; padding-bottom: 0; }
+.sidebar-popular__link:hover { color: var(--accent); }
+.sidebar-popular__link span[aria-hidden] { color: var(--accent); }
