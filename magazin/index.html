@@ -82,6 +82,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       gap: 32px;
       padding: 64px 0;
     }
+    .blog-card--more { display: none; }
+    .blog-card--more.is-shown { display: flex; }
+    .blog-more { text-align: center; padding: 0 0 72px; margin-top: -24px; }
+    .blog-more__count { font-size: .85rem; color: var(--text-sec); margin-bottom: 16px; }
+    .blog-more[hidden] { display: none; }
     .blog-card {
       background: #fff;
       border: 1px solid var(--border);
@@ -419,7 +424,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Generalunternehmer vs. Architekt -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/generalunternehmer-vs-architekt-featured.webp" alt="Generalunternehmer vs. Architekt" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -433,7 +438,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Küche renovieren Kosten 2026 -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/kueche-renovieren-featured.webp" alt="Küche renovieren Kosten 2026" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -447,7 +452,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Teilsanierung planen -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/teilsanierung-planen-zuerich-1.jpg" alt="Teilsanierung planen: Diese Kosten kommen auf Sie zu" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -461,7 +466,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Teilsanierung oder Komplettsanierung -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/teilsanierung-oder-komplettsanierung-zuerich-1.jpg" alt="Teilsanierung oder Komplettsanierung: Was ist der Unterschied?" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -475,7 +480,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Trockenbau Fragen Auftrag -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/trockenbau-fragen-auftrag-zuerich-1.jpg" alt="Diese Fragen sollten Sie vor dem Trockenbau-Auftrag klären" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -489,7 +494,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Smart Home Installateur Zürich -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/smart-home-installateur-zuerich-1.jpg" alt="Smart Home Installateur in Zürich finden" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -503,7 +508,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Gipser Zürich beauftragen -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/gipser-beauftragen-zuerich-1.jpg" alt="Gipser in Zürich beauftragen seriösen Betrieb finden" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -517,7 +522,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Küchensanierung Fachbetrieb Zürich -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/kuechensanierung-fachbetrieb-zuerich-1.jpg" alt="Küchensanierung in Zürich Fachbetrieb beauftragen" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -531,7 +536,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Garantien Badsanierung -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/garantien-badsanierung-1.jpg" alt="Garantien bei einer Badsanierung einfordern" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -545,7 +550,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Innenausbau-Betrieb wählen -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/innenausbau-betrieb-waehlen-1.jpg" alt="Innenausbau-Betrieb wählen – worauf Sie achten sollten" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -559,7 +564,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Offerte Altbausanierung -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/offerte-altbausanierung-1.jpg" alt="Offerte für eine Altbausanierung richtig prüfen" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -573,7 +578,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Warnsignale unseriöser Generalunternehmer -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/warnsignale-generalunternehmer-1.jpg" alt="Warnsignale unseriöser Generalunternehmer erkennen" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -587,7 +592,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Seriöser Sanierungsbetrieb Zürich -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/serioeser-sanierungsbetrieb-1.jpg" alt="Seriöser Sanierungsbetrieb Zürich erkennen" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -601,7 +606,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Checkliste Trockenbau -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/checkliste-trockenbau-1.jpg" alt="Checkliste Trockenbau" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -615,7 +620,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Smart Home Budget 2026 -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/smart-home-budget-1.jpg" alt="Smart Home Budget 2026 Planung Schweiz" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -629,7 +634,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Verputzarten im Vergleich -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/verputzarten-vergleich-1.png" alt="verputzarten-vergleich-1" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -643,7 +648,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Badsanierung planen -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/badsanierung-planen-1.png" alt="badsanierung-planen-1" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -657,7 +662,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Umbau Kosten -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/umbau-kosten-1.png" alt="umbau-kosten-1" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -670,7 +675,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </article>
 
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/checkliste-altbausanierung-3.jpg" alt="Checkliste Altbausanierung: Diese Punkte sollten Sie prüfen" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -684,7 +689,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Generalunternehmer Kosten -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/generalunternehmer-kosten-1.jpg" alt="Generalunternehmer Kosten: Was kostet die Komplettbetreuung?" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -698,7 +703,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Trockenbauwand vs. Mauerwerk -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/trockenbau-vs-mauerwerk-1.jpg" alt="Trockenbauwand vs. Mauerwerk: Was sind die Unterschiede?" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -712,7 +717,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Wohnungssanierung Kosten 2026 -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/wohnungssanierung-kosten-1.jpg" alt="Wohnungssanierung Kosten 2026: Womit müssen Sie rechnen?" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -726,7 +731,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Was ist Smart Home -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/smart-home-erklaert-1.jpg" alt="Was ist Smart Home und wie funktioniert es eigentlich?" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -740,7 +745,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Küche sanieren oder Neubau -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/kuechensanierung-neubau-1.jpg" alt="Küche sanieren oder komplett neu bauen: Was ist sinnvoller?" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -754,7 +759,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Gipser Aufgaben -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/gipser-aufgaben-1.jpg" alt="Was macht ein Gipser eigentlich genau?" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -768,7 +773,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Feuchtigkeit Badezimmer -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/feuchtigkeit-badezimmer-1.jpg" alt="Feuchtigkeit im Badezimmer: Wann wird sie zum Problem?" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -782,7 +787,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Badezimmer sanieren Warnzeichen -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/badezimmer-warnzeichen-1.jpg" alt="Woran erkennt man, dass das Badezimmer saniert werden muss?" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -796,7 +801,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Grundriss ändern -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="https://images.unsplash.com/photo-1503174971373-b1f69850bded?w=800&q=80&fit=crop" alt="Grundriss ändern – Planung und Umsetzung" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -810,7 +815,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Altbau sanieren -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/altbau-sanieren-featured.jpg" alt="Altbau sanieren – versteckte Probleme" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -824,7 +829,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Generalunternehmer -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/generalunternehmer-featured.jpg" alt="Was macht ein Generalunternehmer?" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -838,7 +843,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article: Wohnung sanieren -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="/assets/images/magazin/wohnung-sanieren-featured.jpg" alt="Wohnung sanieren – Wann lohnt sich eine Renovation?" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -852,7 +857,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article 1: Küchensanierung -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=640&q=80&fit=crop" alt="Küchensanierung Zürich Kosten" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -866,7 +871,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article 2: Smart Home -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=640&q=80&fit=crop" alt="Smart Home Zürich Kosten" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -880,7 +885,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article 3: Badsanierung -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=640&q=80&fit=crop" alt="Badezimmer Renovierung Zürich" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -894,7 +899,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </article>
 
       <!-- Article 4: Wohnungssanierung -->
-      <article class="blog-card">
+      <article class="blog-card blog-card--more">
         <img class="blog-card__img" src="https://images.unsplash.com/photo-1560184897-ae75f418493e?w=640&q=80&fit=crop" alt="Wohnungssanierung Zürich" loading="lazy" />
         <div class="blog-card__body">
           <div class="blog-card__meta">
@@ -907,6 +912,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
       </article>
 
+    </div>
+    <div class="blog-more" id="blogMore">
+      <p class="blog-more__count" id="blogMoreCount" aria-live="polite"></p>
+      <button type="button" class="btn btn--outline" id="blogMoreBtn" data-i18n-de="Mehr Artikel laden" data-i18n-en="Load more articles">Mehr Artikel laden</button>
     </div>
   </div>
 </section>
@@ -970,6 +979,26 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </footer>
 
+<noscript><style>.blog-card--more{display:flex!important}.blog-more{display:none}</style></noscript>
+<script>
+(function(){
+  var PAGE=9, btn=document.getElementById('blogMoreBtn'), box=document.getElementById('blogMore'), cnt=document.getElementById('blogMoreCount');
+  if(!btn) return;
+  var all=document.querySelectorAll('.blog-card'), total=all.length;
+  function lang(){return document.documentElement.lang==='en'?'en':'de';}
+  function update(){
+    var left=document.querySelectorAll('.blog-card--more:not(.is-shown)').length, shown=total-left;
+    cnt.textContent=lang()==='en'?(shown+' of '+total+' articles'):(shown+' von '+total+' Artikeln');
+    if(!left) box.hidden=true;
+  }
+  btn.addEventListener('click',function(){
+    var hidden=document.querySelectorAll('.blog-card--more:not(.is-shown)');
+    for(var i=0;i<Math.min(PAGE,hidden.length);i++) hidden[i].classList.add('is-shown');
+    update();
+  });
+  update();
+})();
+</script>
 <script src="/assets/js/main.js"></script>
 <script src="/assets/js/lang.js"></script>
 </body>
